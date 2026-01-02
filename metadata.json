@@ -1,0 +1,7 @@
+{
+  "name": "Helplow - Fast, Simple, Trusted Daily Services",
+  "description": "An interactive service-on-demand platform inspired by InDrive for everyday services like delivery, pet care, cleaning, and assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
